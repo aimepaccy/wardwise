@@ -1,6 +1,6 @@
 # WardWise (study packs from ward-round teaching)
 
-**Read first:** `../_hub/PROFILE.md` and `../_hub/CONVENTIONS.md`. Then `PROGRESS.md` in this folder. The rules below add to those files. The full plan is in `docs/plan.md`.
+**Read first:** `../../_hub/PROFILE.md` and `../../_hub/CONVENTIONS.md`. Then `PROGRESS.md` in this folder. The rules below add to those files. The full plan is in `docs/plan.md`.
 
 ## Goal
 WardWise is a web app MVP. A student records a (role-played) ward-round conversation, and takes photos of handwritten notes (slides and typed notes were removed on 2026-11-10, to keep WardWise to what happens on the ward). WardWise turns them into a study pack: a summary, flashcards, an exam-style quiz, a chat grounded in the session, and further reading from credible sources.
@@ -62,4 +62,4 @@ docs/       plan.md, glossary.md, ideas.md (long-term backlog), design notes
 - Secrets in `backend/.env`; copy from `backend/.env.example`. Never print or commit keys.
 
 ## Phases
-See `docs/plan.md` for the table. Run the Quality reviewer (`../_hub/agents/quality.md`) at the end of every phase.
+See `docs/plan.md` for the table. Run the Quality reviewer (`../../_hub/agents/quality.md`) at the end of every phase.
