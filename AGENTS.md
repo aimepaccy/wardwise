@@ -22,6 +22,8 @@ Building resumed on 2026-10-22, after a pause from 2026-10-13 when the project h
 - Build order and the learning plan are in `PROGRESS.md` (Next).
 
 ## Learning mode (while building)
+**Walkthroughs are product-level** (set 2026-12-19, applies to every project, see `../../_hub/CONVENTIONS.md` §3): how it works and flows in plain words, the new concepts at a light level, then the engineering terms and how to say it to an engineer. Never deep. Where the steps below ask for more depth (code tours, explain-backs, exercises), this line wins.
+
 **Walkthrough, focused on build quality** (agreed 2026-10-10; retyping dropped and explain-back trimmed on 2026-11-06, Rugimbana's call). Every phase follows the same steps, and no phase is skipped:
 1. **Preview:** what we build, why, the tools and libraries, and the concepts Rugimbana will meet (named explicitly).
 2. **Build:** the AI writes the code.
